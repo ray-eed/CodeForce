@@ -9,9 +9,12 @@ public class nextround {
         int z = Integer.parseInt(st.nextToken());
         st = new StringTokenizer(br.readLine());
         int h=0;
+        int[] a = new int[y];
         for(int i=0;i<y;i++){
-            int x = Integer.parseInt(st.nextToken());
-            if(x<=y && x>=z && x>0){
+            a[i] = Integer.parseInt(st.nextToken());
+        }
+        for(int i=0;i<y;i++){
+            if(a[i]>=a[z-1] && a[i]>0){
                 h++;
             }
         }
